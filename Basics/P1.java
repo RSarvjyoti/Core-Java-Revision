@@ -13,7 +13,7 @@ class P1 {
         
         // Litrals
         int num = 0b101;
-        int amount = 10_00_000;
+        int amount = 10_00_000;  
         char a = 'a';
         a++;
         System.out.println(num); // 5
@@ -22,10 +22,22 @@ class P1 {
 
         // Type conversion and casting
         int data = 257;
-        byte k = (byte) data;
+        byte k = (byte) data; // type casting
         System.out.println(k); // 1
         float fl = 5.6f;
         int z = (int) fl;
         System.out.println(z);
+
+        double du = 12.5;
+        float flo = (float) du; // type casting 
+        float ft = 15.6f;
+        double dle = ft; // type conversion
+        System.out.println(flo);
+
+        // Type permotion
+        byte b1 = 10;
+        byte b2 = 30;
+        int res = b1* b2; // out of range in byte so assigned into int 
+        System.out.println(res);
     }
 }
