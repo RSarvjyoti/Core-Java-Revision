@@ -29,7 +29,12 @@ Encapsuation
  - inside static method we can not directly access non-static variable
  - Why?
 
-### Class
-
-
+- Class
+- Naming convension
+- Java follows Camel casing
+- classes and interfaces name start with Capital latter
+- variable and method name should be start small latter
+- constant will all letter capitals
+- #### anonymous object
+- Inheritance
 <!-- https://www.geeksforgeeks.org/java/java-strings-coding-practice-problems/ -->
