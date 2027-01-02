@@ -22,3 +22,14 @@ Encapsuation
 ### Constructor
 - constructor as like a method but it does not return type 
 - Constructor name should be as a Class name
+
+## -------------------- Day 04 -------------------
+- static keyword : making the class member not to the object member. static variable, 
+### static method
+ - inside static method we can not directly access non-static variable
+ - Why?
+
+### Class
+
+
+<!-- https://www.geeksforgeeks.org/java/java-strings-coding-practice-problems/ -->
